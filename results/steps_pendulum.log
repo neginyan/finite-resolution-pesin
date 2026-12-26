@@ -1,0 +1,3 @@
+t = 6: growth 2.263, excess over one step +0.093, sum over unit steps 4.264  ok
+t = 7: growth 2.179, excess over one step +0.171, sum over unit steps 5.125  ok
+t = 8: growth 2.061, excess over one step +0.174, sum over unit steps 5.961  ok

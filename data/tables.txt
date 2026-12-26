@@ -1,0 +1,50 @@
+rows: 9886 used, 207 left out because the box lost more than 1e-6 of the norm (the squeezed ones among them were repeated in flagged.json)
+largest F among the rows left out: +0.1430 (norm error 6e-02)
+
+largest F = dS - E[Lambda_t] by family (columns: hbar)
+| family | n | 1e-02 | 3e-03 | 1e-03 | 1e-04 |
+| F1 | 1337 | -0.0027 | -0.0012 | -0.0006 | -0.0001 |
+| F2 | 734 | -0.0071 | -0.0037 | -0.0018 | -0.0002 |
+| F4 | 1353 | -0.0127 | -0.0060 | -0.0033 | -0.0004 |
+| F5 | 2089 | -0.0051 | -0.0025 | -0.0025 | -0.0002 |
+| random | 1104 | -0.0436 | -0.0185 | -0.0082 | -0.0025 |
+| optimized | 1840 | -0.0033 | +0.0002 | -0.0007 | -0.0001 |
+| leaf | 693 | -0.0024 | -0.0008 | -0.0003 | -0.0000 |
+| backward (S_0 - S_t - E) | 736 | -0.0035 | -0.0014 | -0.0008 | -0.0001 |
+states of the main search with F > 0: [('kick5 n=3', 'max', 0.0031622776601683794, 'from squeezed b=-1', 0.000203), ('kick5 n=3', 'max', 0.0031622776601683794, 'from Fock 5', 0.000203)]
+P2 on the leaf states of fixed length, hbar 1e-02: 35 of 153 above by more than 0.01, largest +3.170 (kick5 n=3, min, half-length 2.00)
+P2 on the leaf states of fixed length, hbar 3e-03: 45 of 169 above by more than 0.01, largest +3.189 (kick5 n=3, min, half-length 2.00)
+P2 on the leaf states of fixed length, hbar 1e-03: 48 of 179 above by more than 0.01, largest +2.810 (kick5 n=3, min, half-length 1.00)
+P2 on the leaf states of fixed length, hbar 1e-04: 55 of 192 above by more than 0.01, largest +2.824 (kick5 n=3, min, half-length 1.00)
+
+false claims: largest excess, and number of states above by more than 0.01
+| claim | 1e-02 | 3e-03 | 1e-03 | 1e-04 |
+| P1: 0.9 E[Lambda] | +0.388 (501 of 2313; kick5 n=3, from random rank 2 #1) | +0.466 (528 of 2194; kick5 n=3, from b=-1) | +0.477 (606 of 2497; kick5 n=3, from b=-1) | +0.494 (544 of 2146; kick5 n=3, F1 b=+2) |
+| P1: 0.95 E[Lambda] | +0.167 (293 of 2313; kick5 n=3, from b=-1) | +0.233 (315 of 2194; kick5 n=3, from b=-1) | +0.227 (367 of 2497; kick5 n=3, from b=-1) | +0.241 (362 of 2146; kick5 n=3, F8 leaf 0.25) |
+| P2: Lambda_t(z0) at the centre, all states | +3.187 (314 of 2160; kick5 n=3, from random rank 1 #1) | +2.826 (244 of 2025; kick5 n=3, from random rank 1 #1) | +2.671 (239 of 2318; kick5 n=3, F1 b=+3) | +1.562 (45 of 1954; kick5 n=3, F1 b=-2) |
+| P2: the same, coherent states only | +1.232 (4 of 48; kick5 n=3, F1 b=+0) | +0.904 (3 of 48; kick5 n=3, F1 b=+0) | +0.523 (2 of 48; kick5 n=3, F1 b=+0) | +0.071 (1 of 48; kick5 n=3, F1 b=+0) |
+| P2: the same, squeezed |b| = 1 | +2.094 (13 of 96; kick5 n=3, F1 b=+1) | +1.751 (10 of 96; kick5 n=3, F1 b=-1) | +1.459 (8 of 96; kick5 n=3, F1 b=-1) | +0.585 (5 of 96; kick5 n=3, F1 b=-1) |
+| P3: E[ln cosh Lambda] | +0.672 (1039 of 2313; kick5 n=2, F8 leaf 2.00) | +0.692 (953 of 2194; kick5 n=3, from b=-1) | +0.684 (1098 of 2497; kick5 n=2, F8 leaf 2.00) | +0.690 (903 of 2146; kick5 n=3, F8 leaf 0.50) |
+
+most dangerous example: pendulum, optimized near the unstable point, F on the finer grids
+| t | hbar = 10^-2.0 | hbar = 10^-2.5 | hbar = 10^-3.0 | hbar = 10^-3.5 |
+| 3 | -0.0154 | -0.0081 | -0.0034 |  |
+| 4 | +0.0003 | -0.0005 | -0.0004 |  |
+| 5 | +0.0283 | +0.0137 | +0.0055 | +0.0019 |
+| 6 | +0.0926 | +0.0542 | +0.0264 | +0.0114 |
+| 7 | +0.1707 | +0.1358 | +0.0838 | +0.0443 |
+| 8 | +0.1737 | +0.2177 | +0.1789 | +0.1198 |
+| 9 | +0.1226 | +0.1935 | +0.2469 | +0.2152 |
+| 12 | +0.2481 | +0.2122 | +0.1426 |  |
+the same numbers ordered by x = sigma e^t:
+x=0.4:-0.0034(t=3)  x=0.8:-0.0081(t=3)  x=1.2:-0.0004(t=4)  x=1.4:-0.0154(t=3)  x=1.9:+0.0019(t=5)  x=2.2:-0.0005(t=4)  x=3.3:+0.0055(t=5)  x=3.9:+0.0003(t=4)  x=5.1:+0.0114(t=6)  x=5.9:+0.0137(t=5)  x=9.0:+0.0264(t=6)  x=10.5:+0.0283(t=5)  x=13.8:+0.0443(t=7)  x=16.0:+0.0542(t=6)  x=24.5:+0.0838(t=7)  x=28.5:+0.0926(t=6)  x=37.5:+0.1198(t=8)  x=43.6:+0.1358(t=7)  x=66.7:+0.1789(t=8)  x=77.5:+0.1707(t=7)  x=101.9:+0.2152(t=9)  x=118.5:+0.2177(t=8)  x=181.2:+0.2469(t=9)  x=210.8:+0.1737(t=8)  x=322.2:+0.1935(t=9)  x=573.0:+0.1226(t=9)  x=3639.3:+0.1426(t=12)  x=6471.7:+0.2122(t=12)  x=11508.5:+0.2481(t=12)
+
+fixed systems of family F10, F/sigma^2 for hbar = 3e-2 ... 1e-4
+kicks 2, E[Lambda] 1.27: 3e-02: +0.005232 (+0.35)  1e-02: +0.002257 (+0.45)  3e-03: +0.000762 (+0.51)  1e-03: +0.000264 (+0.53)  3e-04: +0.000081 (+0.54)  1e-04: +0.000027 (+0.54)
+kicks 2, E[Lambda] 1.51: 3e-02: +0.011461 (+0.76)  1e-02: +0.005586 (+1.12)  3e-03: +0.001789 (+1.19)  1e-03: +0.000561 (+1.12)  3e-04: +0.000161 (+1.08)  1e-04: +0.000054 (+1.09)
+kicks 3, E[Lambda] 1.91: 3e-02: +0.021102 (+1.41)  1e-02: +0.011037 (+2.21)  3e-03: +0.003968 (+2.65)  1e-03: +0.001396 (+2.79)  3e-04: +0.000437 (+2.92)  1e-04: +0.000148 (+2.96)
+kicks 4, E[Lambda] 2.36: 3e-02: +0.034373 (+2.29)  1e-02: +0.022202 (+4.44)  3e-03: +0.009652 (+6.43)  1e-03: +0.003706 (+7.41)  3e-04: +0.001046 (+6.97)  1e-04: +0.000313 (+6.26)
+kicks 5, E[Lambda] 2.43: 3e-02: +0.037300 (+2.49)  1e-02: +0.022815 (+4.56)  3e-03: +0.010008 (+6.67)  1e-03: +0.003203 (+6.41)  3e-04: +0.000639 (+4.26)  1e-04: +0.000245 (+4.89)
+F9 (optimization along the leaves) hbar 1e-02: 96 runs, largest F +0.00339 (kick5 n=2 steep), number with F>0: 6
+F9 (optimization along the leaves) hbar 3e-03: 96 runs, largest F +0.02846 (kick5 n=3 max), number with F>0: 4
+two degrees of freedom: 53 states, 50 usable (norm within 2%), largest F -0.176 +- 0.010; the others: [(-0.72, 0.01, -0.02), (-1.65, 0.04, -0.1), (-0.65, 0.06, -0.05)]

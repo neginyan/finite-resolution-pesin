@@ -1,0 +1,14 @@
+growth against torus.growth (separate loop): largest difference 2.3e-09  ok
+K 5.0 hbar 1e-02,  8 kicks, steps of 1: largest (growth - bound) of a step -0.1031, smallest (sum of bounds - growth) +0.390  ok | with 0.8 of the bound: +0.2328
+K 5.0 hbar 1e-02,  8 kicks, steps of 2: largest (growth - bound) of a step -0.1110, smallest (sum of bounds - growth) +0.416  ok | with 0.8 of the bound: +0.4497
+K 5.0 hbar 1e-02,  8 kicks, steps of 3: largest (growth - bound) of a step -0.1550, smallest (sum of bounds - growth) +0.284  ok | with 0.8 of the bound: +0.6196
+K 5.0 hbar 1e-01, 12 kicks, steps of 1: largest (growth - bound) of a step -0.2299, smallest (sum of bounds - growth) +0.567  ok | with 0.8 of the bound: +0.0418
+K 5.0 hbar 1e-01, 12 kicks, steps of 2: largest (growth - bound) of a step -0.2834, smallest (sum of bounds - growth) +0.564  ok | with 0.8 of the bound: +0.2651
+K 5.0 hbar 1e-01, 12 kicks, steps of 3: largest (growth - bound) of a step -0.5067, smallest (sum of bounds - growth) +0.609  ok | with 0.8 of the bound: +0.2452
+K 1.5 hbar 1e-02, 12 kicks, steps of 1: largest (growth - bound) of a step -0.0202, smallest (sum of bounds - growth) +0.303  ok | with 0.8 of the bound: +0.1865
+K 1.5 hbar 1e-02, 12 kicks, steps of 2: largest (growth - bound) of a step -0.0336, smallest (sum of bounds - growth) +0.298  ok | with 0.8 of the bound: +0.3440
+K 1.5 hbar 1e-02, 12 kicks, steps of 3: largest (growth - bound) of a step -0.0741, smallest (sum of bounds - growth) +0.393  ok | with 0.8 of the bound: +0.4304
+K 0.5 hbar 1e-02, 30 kicks, steps of 1: largest (growth - bound) of a step -0.0573, smallest (sum of bounds - growth) +0.288  ok | with 0.8 of the bound: +0.0817
+K 0.5 hbar 1e-02, 30 kicks, steps of 2: largest (growth - bound) of a step -0.0932, smallest (sum of bounds - growth) +0.400  ok | with 0.8 of the bound: +0.1525
+K 0.5 hbar 1e-02, 30 kicks, steps of 5: largest (growth - bound) of a step -0.1176, smallest (sum of bounds - growth) +0.184  ok | with 0.8 of the bound: +0.2953
+the wrong bound 0.8 E[Lambda_r] is broken in 12 of 12 rows  ok

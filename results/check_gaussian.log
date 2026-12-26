@@ -1,0 +1,5 @@
+20000 random covariances, all ranks: smallest margin 5.5e-10; 0.98 of the bound broken 7139 times  ok
+d = 1, direct maximization: 0.397038, bound 0.397057  ok
+d = 2, direct maximization: 2.414658, bound 2.414905  ok
+d = 3, direct maximization: 2.670390, bound 2.670953  ok
+M = rotation by 90 degrees times diag(3, 1/3): the gains under M and M^-1 add to 2.1972, above both bounds for |M|, |M|^-1  ok

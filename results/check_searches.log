@@ -1,0 +1,27 @@
+A: gain / ln s, s = 3, b = +2 (0.95 is broken for b = +2)                              +0.985330  stored +0.985330  ok
+A: gain / ln s, s = 3, b = -2 (0.95 is broken for b = +2)                              -0.877632  stored -0.877632  ok
+D: S_t - S_0 - ln cosh Lambda, kick2 n=2, hbar 1e-02                                   +0.029857  stored +0.029857  ok
+D: S_t - S_0 - ln cosh Lambda, kick2 n=2, hbar 1e-03                                   +0.002188  stored +0.002188  ok
+D: S_t - S_0 - ln cosh Lambda, pend t=3, hbar 1e-02                                    +0.002651  stored +0.002651  ok
+D: S_t - S_0 - ln cosh Lambda, pend t=3, hbar 1e-03                                    +0.000970  stored +0.000970  ok
+C: F of family F10, 2 kicks, hbar 1e-02                                                +0.002257  stored +0.002257  ok
+C: F of family F10, 2 kicks, hbar 1e-03                                                +0.000264  stored +0.000264  ok
+C: F of family F10, 2 kicks, hbar 1e-02                                                +0.005586  stored +0.005586  ok
+C: F of family F10, 2 kicks, hbar 1e-03                                                +0.000561  stored +0.000561  ok
+C: F of family F10, 4 kicks, hbar 1e-02                                                +0.022202  stored +0.022202  ok
+C: F of family F10, 4 kicks, hbar 1e-03                                                +0.003706  stored +0.003706  ok
+C: pendulum, optimized, t = 5, hbar 1.0e-02                                            +0.028320  stored +0.028320  ok
+C: pendulum, optimized, t = 5, hbar 3.2e-03                                            +0.013670  stored +0.013670  ok
+C: pendulum, optimized, t = 6, hbar 1.0e-02                                            +0.092602  stored +0.092602  ok
+C: pendulum, optimized, t = 6, hbar 3.2e-03                                            +0.054179  stored +0.054179  ok
+C: pendulum, optimized, t = 7, hbar 1.0e-02                                            +0.170680  stored +0.170680  ok
+C: pendulum, optimized, t = 7, hbar 3.2e-03                                            +0.135850  stored +0.135850  ok
+C: pendulum, optimized, t = 8, hbar 1.0e-02                                            +0.173717  stored +0.173717  ok
+C: pendulum, optimized, t = 8, hbar 3.2e-03                                            +0.217692  stored +0.217692  ok
+C: largest F of the search, kick2 n=1, direct                                          -0.046829  stored -0.046829  ok
+C: largest F of the search, kick2 n=1, random                                          -0.472629  stored -0.472629  ok
+C: largest F of the search, kick2 n=1, optimized                                       -0.040135  stored -0.040135  ok
+C: largest F of the search, pend t=1, direct                                           -0.005781  stored -0.005781  ok
+C: largest F of the search, pend t=1, random                                           -0.043649  stored -0.043649  ok
+C: largest F of the search, pend t=1, optimized                                        -0.003309  stored -0.003309  ok
+all agree

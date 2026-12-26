@@ -1,0 +1,2 @@
+t 5 hbar 1.0e-02: excess quantum +0.0283, classical transport +0.0257 (coarser grid +0.0257), share 0.91; negative mass 2.7e-06 lost 0.0e+00 norm 1.00000; points 1.6e+07 3s
+quantum 0.0283 (stored 0.0283), classical flow 0.0257 (stored 0.0257)  ok

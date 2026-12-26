@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "finite-resolution-pesin: figures and numerical checks for 'A finite-resolution Pesin theorem for the Wehrl entropy'"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/neginyan/finite-resolution-pesin"
+authors:
+  - family-names: "Namba"
+    given-names: "Taishi"
+    orcid: "https://orcid.org/0009-0002-7098-970X"
+    affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+keywords:
+  - Wehrl entropy
+  - Husimi function
+  - Pesin formula
+  - Lyapunov exponent
+  - Kolmogorov-Sinai entropy
+  - quantum chaos
+  - semiclassical analysis
+  - coarse-graining
+  - Hamiltonian flow

@@ -1,0 +1,5 @@
+Fig. 1, K = 5, hbar = 1e-2, 1-3 kicks: recomputed [0.86595 1.80734 2.74501], stored [0.86596 1.80734 2.74501]  ok
+hbar 1e-03: largest |growth - ln cosh Lambda| after 1, 2 kicks: [0.00149 0.26012]; largest |growth - Lambda|: [0.678 0.702]
+hbar 1e-04: largest |growth - ln cosh Lambda| after 1, 2 kicks: [0.00015 0.03541]; largest |growth - Lambda|: [0.677 0.694]
+Theorem 10: the difference after one kick is below 2e-3 at hbar = 1e-3 and decreases with hbar                 ok
+wrong version Lambda_t instead of ln cosh Lambda_t is rejected                                                 ok
