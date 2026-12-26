@@ -1,16 +1,17 @@
 # How fast can a quantum state lose its phase-space detail?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655871.svg)](https://doi.org/10.5281/zenodo.25655871)
 [![verify](https://github.com/neginyan/finite-resolution-pesin/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/finite-resolution-pesin/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Figures and numerical checks for the paper
 
-> Taishi Namba, *A finite-resolution Pesin theorem for the Wehrl entropy* (2026).
+> Taishi Namba, *A finite-resolution Pesin theorem for the Wehrl entropy* (2026), doi:[`10.5281/zenodo.25655871`](https://doi.org/10.5281/zenodo.25655871).
 
 **The result.** Chaos stretches and folds a phase-space distribution into ever finer patterns, and an observer of finite resolution loses sight of them. At the resolution set by the uncertainty principle this loss is measured by the Wehrl entropy, the entropy of the Husimi function. For Hamiltonians *H* = α|p|²/2 + *V*(q) with bounded smooth potentials the paper proves, as ħ → 0:
 
 - **The Pesin rate is reached.** The Wehrl entropy of a coherent state grows per unit time by the sum of the positive Lyapunov exponents of its classical orbit, for times up to *c* ln(1/ħ), *c* < 1/(6λ₁). For smooth invariant measures the mean rate is the Kolmogorov–Sinai entropy.
-- **Nothing exceeds it in the long run.** If the time-averaged Husimi functions of a sequence of states converge to a probability measure, this measure is invariant and the mean rate of change is at most the mean of that sum over it, on every time scale that tends to infinity.
+- **Nothing exceeds it in the long run.** If the time-averaged Husimi functions of a sequence of states converge to a probability measure, this measure is invariant and the mean rate of change is at most the mean of that sum over it, on every time scale that tends to infinity. For states of bounded extent such a rate can last only for a multiple of ln(1/ħ).
 - **Both follow from estimates at finite ħ and finite time**, with an error that does not depend on the state.
 
 **What can be checked here.** The proofs are analytic and are in the paper; none of them uses a computation. This repository draws the figures, tests the theorems on families of states, and holds the searches for states that violate the bounds.

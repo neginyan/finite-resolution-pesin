@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper and this repository."
 title: "finite-resolution-pesin: figures and numerical checks for 'A finite-resolution Pesin theorem for the Wehrl entropy'"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25655308
 license: MIT
 repository-code: "https://github.com/neginyan/finite-resolution-pesin"
 authors:
@@ -20,3 +21,15 @@ keywords:
   - semiclassical analysis
   - coarse-graining
   - Hamiltonian flow
+preferred-citation:
+  type: article
+  title: "A finite-resolution Pesin theorem for the Wehrl entropy"
+  authors:
+    - family-names: "Namba"
+      given-names: "Taishi"
+      orcid: "https://orcid.org/0009-0002-7098-970X"
+  year: 2026
+  doi: 10.5281/zenodo.25655871
+  publisher:
+    name: "Zenodo"
+  notes: "Preprint"
